@@ -1,0 +1,15 @@
+Real world situation
+
+Security team suspects brute-force login attacks.
+
+Your task Analyze logs:
+
+Copy code
+
+/var/log/auth.log
+
+Find:
+
+Failed login attempts
+Top attacking IP adresses
+Number of attempts per IP
