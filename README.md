@@ -1,6 +1,6 @@
 # Brute Force Attack Log Analysis
 
-## 📌 Project Overview
+## Project Overview
 
 This project analyzes authentication logs to detect potential **brute-force login attacks** on a Linux system.
 
@@ -20,7 +20,7 @@ The analysis is performed on the system log file:
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 
 **Real World Scenario**
 
@@ -34,7 +34,7 @@ Your task is to analyze authentication logs and extract the following informatio
 
 ---
 
-## ⚙️ Technologies Used
+## Technologies Used
 
 * **Linux**
 * **Bash Scripting**
@@ -46,7 +46,7 @@ Your task is to analyze authentication logs and extract the following informatio
 
 ---
 
-## 📂 Log File Used
+## Log File Used
 
 ```
 /var/log/auth.log
@@ -60,7 +60,7 @@ This file contains authentication-related events such as:
 
 ---
 
-## 🧠 Script Logic
+## Script Logic
 
 The script performs the following steps:
 
@@ -72,7 +72,7 @@ The script performs the following steps:
 
 ---
 
-## 📜 Bash Script
+## Bash Script
 
 ```bash
 #!/bin/bash 
@@ -100,7 +100,7 @@ echo "Analysis Completed."
 
 ---
 
-## ▶️ How to Run the Script
+## How to Run the Script
 
 1. Clone the repository or download the script.
 
@@ -120,7 +120,7 @@ sudo ./brute_force_analysis.sh
 
 ---
 
-## 📊 Example Output
+## Example Output
 
 ```
 --- Brute Force Attack Analysis ---
@@ -145,7 +145,7 @@ Analysis Completed.
 
 ---
 
-## 🔍 Commands Explained
+## Commands Explained
 
 ### grep
 
@@ -177,7 +177,7 @@ Displays the top attacking IP addresses.
 
 ---
 
-## 🛡️ Security Importance
+## Security Importance
 
 Analyzing authentication logs helps in:
 
@@ -190,7 +190,7 @@ Security teams often use such scripts for **quick incident investigation and mon
 
 ---
 
-## 🚀 Possible Improvements
+## Possible Improvements
 
 Future enhancements could include:
 
@@ -201,6 +201,6 @@ Future enhancements could include:
 
 ---
 
-## 📜 License
+## License
 
 This project is open-source and available for learning and security practice.
